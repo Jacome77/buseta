@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Colores de asientos -->
+    <color name="seat_available_bg">#FFF3F4F6</color>
+    <color name="seat_available_stroke">#FF2E7D32</color>
+    <color name="seat_available_text">#FF1F2937</color>
+    <color name="seat_available_subtext">#FF4B5563</color>
+
+    <color name="seat_paid_bg">#FF2E7D32</color>
+    <color name="seat_paid_stroke">#FF1B5E20</color>
+
+    <color name="seat_pending_bg">#FFEF6C00</color>
+    <color name="seat_pending_stroke">#FFE65100</color>
+
+    <color name="cabin_bg">#FFE5E7EB</color>
+    <color name="cabin_text">#FF374151</color>
+    <color name="aisle_text">#FF9CA3AF</color>
+    <color name="danger_red">#FFC62828</color>
+
+    <!-- Colores de etiquetas de Encomiendas y Caja -->
+    <color name="badge_paid_bg">#FFE8F5E9</color>
+    <color name="badge_paid_text">#FF1B5E20</color>
+    <color name="badge_pending_bg">#FFFFF3E0</color>
+    <color name="badge_pending_text">#FFE65100</color>
+    <color name="badge_delivered_bg">#FFE3F2FD</color>
+    <color name="badge_delivered_text">#FF0D47A1</color>
+    <color name="whatsapp_green">#FF1B873F</color>
+</resources>

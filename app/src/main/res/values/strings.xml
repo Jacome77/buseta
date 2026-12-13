@@ -1,0 +1,131 @@
+<resources>
+    <string name="app_name">Buseta</string>
+
+    <!-- Navegación inferior -->
+    <string name="tab_buseta">Buseta</string>
+    <string name="tab_encomiendas">Encomiendas</string>
+    <string name="tab_caja">Caja</string>
+
+    <!-- Encabezado superior fijo -->
+    <string name="header_loading_turno">Cargando turno…</string>
+    <string name="header_no_turnos">Sin turnos (toca + Nueva ruta)</string>
+    <string name="header_counters_format">%1$d/%2$d Puestos • %3$d Maletas</string>
+    <string name="dialog_select_turno_title">Seleccionar ruta / turno</string>
+    <string name="action_new_turno">+ Nuevo turno</string>
+    <string name="action_new_route_short">Nueva ruta</string>
+    <string name="action_delete_turno">Eliminar turno</string>
+    <string name="action_close">Cerrar</string>
+    <string name="dialog_pick_delete_turno_title">¿Qué turno deseas eliminar?</string>
+    <string name="dialog_delete_turno_confirm_title">¿Eliminar este turno?</string>
+    <string name="dialog_delete_turno_confirm_message">Se eliminará «%1$s» junto con todos sus puestos y encomiendas.</string>
+    <string name="toast_turno_deleted">Turno eliminado</string>
+    <string name="dialog_new_turno_title">Nuevo turno de buseta</string>
+    <string name="hint_turno_ruta">Ruta (ej. Ocaña - El Carmen)</string>
+    <string name="hint_turno_hora">Hora de salida (ej. 2:00 PM)</string>
+    <string name="hint_turno_puestos">Número de puestos</string>
+    <string name="hint_turno_tarifa">Valor pasaje base ($)</string>
+    <string name="action_create">Crear</string>
+    <string name="action_cancel">Cancelar</string>
+
+    <!-- Mapa de la buseta -->
+    <string name="legend_available">Disponible</string>
+    <string name="legend_paid">Pagado</string>
+    <string name="legend_pending">Por pagar</string>
+    <string name="cabin_driver">Conductor</string>
+    <string name="cabin_door">Puerta</string>
+    <string name="seat_number_format">#%1$d</string>
+    <string name="seat_available_label">Libre</string>
+    <string name="seat_default_pickup">Sin punto</string>
+
+    <!-- BottomSheet Apartar / Editar Puesto -->
+    <string name="sheet_title_reserve">Apartar Puesto #%1$d</string>
+    <string name="sheet_title_edit">Editar Puesto #%1$d</string>
+    <string name="hint_passenger_name">Nombre del pasajero</string>
+    <string name="hint_passenger_phone">Teléfono (opcional)</string>
+    <string name="label_pickup_point">¿Dónde espera?</string>
+    <string name="pickup_terminal">Terminal</string>
+    <string name="pickup_parque">El Parque</string>
+    <string name="pickup_la_y">La Y</string>
+    <string name="pickup_hospital">Hospital</string>
+    <string name="pickup_otro">Otro</string>
+    <string name="hint_pickup_other">Escribe el punto de recogida</string>
+    <string name="label_luggage_question">¿Tiene maleta atrás?</string>
+    <string name="label_payment_status">Estado de pago</string>
+    <string name="payment_paid">Ya pagó</string>
+    <string name="payment_pending">Paga al subir / Debe</string>
+    <string name="label_payment_method">Medio de pago</string>
+    <string name="method_cash">Efectivo</string>
+    <string name="method_transfer">Transferencia</string>
+    <string name="hint_fare_amount">Valor del pasaje ($)</string>
+    <string name="action_save_seat">Guardar puesto</string>
+    <string name="action_charge_now">Cobrar ya</string>
+    <string name="action_release_seat">Liberar puesto</string>
+    <string name="dialog_charge_method_title">¿Cómo pagó el pasajero?</string>
+    <string name="dialog_release_confirm_title">¿Liberar puesto #%1$d?</string>
+    <string name="dialog_release_confirm_message">Se borrarán los datos del pasajero en este asiento.</string>
+    <string name="error_passenger_name_required">Ingresa el nombre del pasajero</string>
+    <string name="error_pickup_other_required">Indica dónde espera el pasajero</string>
+    <string name="error_fare_invalid">Ingresa un valor válido</string>
+    <string name="toast_seat_saved">Puesto #%1$d guardado</string>
+    <string name="toast_seat_charged">Puesto #%1$d marcado como pagado</string>
+    <string name="toast_seat_released">Puesto #%1$d liberado</string>
+
+    <!-- Módulo 2: Encomiendas -->
+    <string name="filter_all">Todas</string>
+    <string name="filter_pending">Por cobrar</string>
+    <string name="filter_paid">Pagadas</string>
+    <string name="fab_new_encomienda">Nueva Encomienda</string>
+    <string name="empty_encomiendas_all">No hay encomiendas registradas en este turno.</string>
+    <string name="empty_encomiendas_filtered">No hay encomiendas en este filtro.</string>
+    <string name="badge_paid">PAGADO</string>
+    <string name="badge_collect">COBRAR</string>
+    <string name="badge_delivered">ENTREGADA</string>
+    <string name="encomienda_recipient_format">Para: %1$s</string>
+    <string name="encomienda_sender_format">Envía: %1$s</string>
+    <string name="encomienda_delivery_format">Entrega: %1$s</string>
+    <string name="action_mark_collected">Cobrado</string>
+    <string name="action_mark_delivered">Entregado</string>
+    <string name="action_undo_delivered">Deshacer entrega</string>
+    <string name="sheet_new_encomienda">Nueva Encomienda</string>
+    <string name="sheet_edit_encomienda">Editar Encomienda</string>
+    <string name="label_package_quick_type">Tipo rápido</string>
+    <string name="quick_type_caja">Caja</string>
+    <string name="quick_type_sobre">Sobre</string>
+    <string name="quick_type_bulto">Bulto</string>
+    <string name="quick_type_bolsa">Bolsa</string>
+    <string name="hint_encomienda_desc">Descripción del paquete (ej. caja, sobre, bulto)</string>
+    <string name="hint_recipient_name">¿Para quién va? (Destinatario)</string>
+    <string name="hint_recipient_phone">Teléfono destinatario (opcional)</string>
+    <string name="hint_sender_name">Remitente (opcional)</string>
+    <string name="hint_delivery_place">Lugar de entrega</string>
+    <string name="hint_freight_amount">Valor del flete ($)</string>
+    <string name="encomienda_payment_paid">Pagado</string>
+    <string name="encomienda_payment_cod">Paga contra entrega</string>
+    <string name="action_save_encomienda">Guardar encomienda</string>
+    <string name="action_delete_encomienda">Eliminar encomienda</string>
+    <string name="dialog_delete_encomienda_title">¿Eliminar encomienda?</string>
+    <string name="dialog_delete_encomienda_message">Esta encomienda se eliminará del turno actual.</string>
+    <string name="dialog_encomienda_charge_title">¿Cómo se cobró la encomienda?</string>
+    <string name="error_encomienda_desc_required">Describe el paquete</string>
+    <string name="error_recipient_required">Indica el destinatario</string>
+    <string name="error_delivery_required">Indica el lugar de entrega</string>
+    <string name="toast_encomienda_saved">Encomienda guardada</string>
+    <string name="toast_encomienda_charged">Encomienda marcada como cobrada</string>
+    <string name="toast_encomienda_delivered">Estado de entrega actualizado</string>
+    <string name="toast_encomienda_deleted">Encomienda eliminada</string>
+
+    <!-- Módulo 3: Caja y Manifiesto -->
+    <string name="caja_total_collected_label">Total recaudado en caja</string>
+    <string name="caja_section_money">Detalle del dinero</string>
+    <string name="caja_cash_label">Total en Efectivo</string>
+    <string name="caja_transfer_label">Total por Transferencia</string>
+    <string name="caja_pending_label">Pendiente por cobrar en ruta</string>
+    <string name="caja_section_summary">Operación del viaje</string>
+    <string name="caja_passengers_title">Pasajeros ocupados</string>
+    <string name="caja_passengers_breakdown">%1$d pagados • %2$d por cobrar • %3$d maletas</string>
+    <string name="caja_encomiendas_title">Encomiendas registradas</string>
+    <string name="caja_encomiendas_breakdown">%1$d pagadas • %2$d contra entrega • %3$d entregadas</string>
+    <string name="action_share_whatsapp">Compartir manifiesto por WhatsApp</string>
+    <string name="chooser_share_manifest">Compartir manifiesto de viaje</string>
+    <string name="toast_no_turno_manifest">Aún no hay un turno activo para compartir</string>
+</resources>

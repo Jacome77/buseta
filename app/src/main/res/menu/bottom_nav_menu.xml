@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_buseta"
+        android:icon="@drawable/ic_nav_buseta"
+        android:title="@string/tab_buseta" />
+    <item
+        android:id="@+id/nav_encomiendas"
+        android:icon="@drawable/ic_nav_encomiendas"
+        android:title="@string/tab_encomiendas" />
+    <item
+        android:id="@+id/nav_caja"
+        android:icon="@drawable/ic_nav_caja"
+        android:title="@string/tab_caja" />
+</menu>
